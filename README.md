@@ -7,7 +7,9 @@
 
 Hi, I'm **Robin**, a software engineer at Studio20 in Kuala Lumpur. I build web and mobile apps.
 
-When a tool feels like magic, I open a small repo and build with it until it doesn't. Most of the repos on this profile started that way.
+When a tool feels like magic, I open a small repo and build with it until it doesn't. The older repos here are from that stage: me learning at my own pace, one idea at a time. They're practice, not products.
+
+That practice paid off. **Now I build production-ready apps**, from the first screen to the server they run on. [Book Review](https://book-review.ainrobin.my) is one you can open: post a review and AI adds a summary and tags in the background.
 
 ### Questions that got out of hand
 
@@ -32,7 +34,7 @@ When a tool feels like magic, I open a small repo and build with it until it doe
 bun create bunship
 ```
 
-Or open [Book Review](https://book-review.ainrobin.my), where AI tags every review in the background, and [AI Notes](https://ai-notes-vert.vercel.app), which answers questions from your own notes.
+Or open [AI Notes](https://ai-notes-vert.vercel.app), which answers questions from your own notes.
 
 ### What should I learn next?
 
