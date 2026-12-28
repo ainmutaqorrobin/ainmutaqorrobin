@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/trail-phone.svg">
-  <img src="./assets/trail.svg" width="100%" alt="I learn by building. Angular in Feb 2024, Next.js in Jul 2024, microservices in Jul 2025, CI/CD in Dec 2025, AWS in Jan 2026, my own CLI in Jul 2026, and whatever comes next.">
+  <img src="./assets/trail.svg" width="100%" alt="I learn by building. Angular in Feb 2024, Next.js in Jul 2024, microservices in Jul 2025, CI/CD in Dec 2025, AWS in Jan 2026, my own CLI in Jul 2026. Learning Kubernetes now.">
 </picture>
 </p>
 
@@ -22,9 +22,9 @@ When a tool feels like magic, I open a small repo and build with it until it doe
 
 ### On the bench right now
 
+- **Kubernetes, which I'm learning now.** TicketingApp already runs on a local cluster, so that's my starting point.
 - **Tools that AI agents can drive.** bunship answers in JSON when an agent is asking, and in prompts when you are.
 - **Motion that follows the scroll.** Evening falls on a hotel as you scroll down [this unofficial concept page](https://smokehouse.ainrobin.my).
-- **Kubernetes.** The next step up from the local cluster that runs TicketingApp.
 
 ### Take something for a spin
 

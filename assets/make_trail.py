@@ -22,7 +22,7 @@ STAGES = [
     ('Dec 2025', 'CI/CD'),
     ('Jan 2026', 'AWS'),
     ('Jul 2026', 'My own CLI'),
-    ('Next', '?'),
+    ('Now', 'Kubernetes'),
 ]
 
 INK, LINE, EDGE = '#0f0f0e', '#4a4841', '#2f2e2a'
@@ -95,7 +95,7 @@ def document(width, height, label, body, css):
 def node(i, x, y):
     box = f'x="{x - 7}" y="{y - 7}" width="14" height="14"'
     if i == len(STAGES) - 1:
-        # Still open: whatever comes next.
+        # Still open: what I am learning now.
         return (
             f'<rect {box} fill="{INK}" stroke="{LINE}" stroke-width="1.5" stroke-dasharray="3 2.6"/>'
             f'<rect class="lit s{i}" {box} fill="{INK}" stroke="{ACCENT}" stroke-width="1.5" '
@@ -127,7 +127,7 @@ def headline(bold, lines, x, y, size, leading):
 
 def wide(regular, bold, label):
     width, height, y = 860, 316, 224
-    left, right = 78, width - 74
+    left, right = 78, width - 86
     step = (right - left) / (len(STAGES) - 1)
     body = regular.draw('Robin / Kuala Lumpur', 44, 56, 13, DIM)
     body += headline(bold, ['I learn by building.'], 42, 130, 50, 0)
@@ -161,7 +161,7 @@ def tall(regular, bold, label):
 if __name__ == '__main__':
     regular, bold = Type(sys.argv[1], 400), Type(sys.argv[1], 700)
     stages = ', '.join(f'{what} in {when}' for when, what in STAGES[:-1])
-    label = f'I learn by building. {stages}, and whatever comes next.'
+    label = f'I learn by building. {stages}. Learning {STAGES[-1][1]} now.'
     here = Path(__file__).parent
     (here / 'trail.svg').write_text(wide(regular, bold, label))
     (here / 'trail-phone.svg').write_text(tall(regular, bold, label))
